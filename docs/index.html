@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto#2-ProgramacionAvanzada</title>
+
+     <!--Referencias hojas de estilo-->
+     <link href="../css/bootstrap.min.css" rel="stylesheet" media="screen">
+       
+     <script src="../js/jquery-3.6.4.min.js"></script>
+     <script src="../js/bootstrap.min.js"></script>
+     <script src="../js/popper.min.js"></script>
+     <link href="../css/indexstyle.css" rel ="stylesheet"/>
+    
+     
+    
+
+</head>
+<body id="id_body">
+    <div id="main_wrapper">
+        <div id="id_container" class="container col-md-12 col-sm-12">
+          <div id="divrow" class="row">
+            <header class="align-items-center justify-content-center justify-content-md-between d-flex flex-wrap border-bottom col-md-12 col-sm-12  row-cols-1">
+              <div class="d-flex col-md-2 col-sm-12 ">
+                <a href="/" class="d-inline-flex link-body-emphasis text-decoration-none ">
+                    <img id="id_logo" src="../source/imagenes/Logo.png" alt="Logo" width="50" height="60" >
+                </a>
+              </div>
+        
+              <ul id="id_ul" class="d-flex flex-wrap nav col-md-6 justify-content-center  col-sm-12 row-cols-1">
+                <li><a href="index.html" class="nav-link px-2 link-secondary">Inicio</a></li>
+                <li><a href="Noticias.html" class="nav-link px-2">Noticias</a></li>
+                <li><a href="Solicitud.html" class="nav-link px-2">Solicitud</a></li>
+                <li><a href="Contactos.html" class="nav-link px-2">Contactos</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link px-2 dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                      Departamentos
+                    </a>
+                    <ul class="dropdown-menu">
+                      <li><a class="dropdown-item" href="Departamento1.html">Recursos Humanos</a></li>
+                      <li><a class="dropdown-item" href="Departamento2.html">Ventas</a></li>
+                      <li><a class="dropdown-item" href="Departamento3.html">Operaciones</a></li>
+                      <li><a class="dropdown-item" href="Departemento4.html">Tecnologias de Informacion</a></li>
+                      
+                      
+                      <!--
+                      <li><hr class="dropdown-divider"></li>
+                      <li><a class="dropdown-item" href="#">Something else here</a></li>
+                      -->
+                    </ul>
+                </li>
+              </ul>
+        
+              <div id="id_logindiv" class="d-flex flex-wrap nav col-md-4 col-sm-12 row-cols-1">
+                    <form class="d-flex col-md-3" role="search">
+                        <input id="id_input" class="form-control me-2" type="search" placeholder="Buscar" aria-label="Search">
+                        <button id="id_btnBuscar" class="btn btn-outline-success" type="submit">Buscar</button>
+                        <div class="dropdown text-end">
+                            <a id="id_imglogin" href="#" class="d-flex link-dark text-decoration-none dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+                            <img src="../source/imagenes/login.png" alt="mdo" width="32" height="32" class="rounded-circle">
+                            </a>
+                            <ul class="dropdown-menu text-small">
+                            <li><a class="dropdown-item" href="#">Configuracion</a></li>
+                            <li><a class="dropdown-item" href="#">Perfil</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#">Iniciar / Cerrar </a></li>
+                            </ul>
+                        </div>
+                    </form>
+              </div>
+
+            </header>
+          </div>
+
+            <section>
+                <div id="id_contenido" class="container col-md-12 col-sm-12 flex-wrap">
+                   
+                    <div class="row mt-5">
+                      <div class="p-4 p-md-5 mb-4 rounded text-bg-dark">
+                        <div class="col-md-10 px-0">
+                          <h1 class="h1 display-4 fst-italic">Soft 4 You</h1>
+                          <h3 class=" h3 display-4 fst-italic">Desarrollo de software a medida</h3>
+
+                          <p id="pb" class="lead my-3">Nuestro personal está especializado en diseñar y desarrollar programas de gestión o software a medida, 
+                            según necesidades, intereses, sector de actividad, número de usuarios, etc.: 
+                            Programas para gestionar la actividad comercial, RRHH, de gestión documental, de control de procesos, gestión integral de empresas, gestión de departamentos</p>
+                          <p class="lead mb-0"><a href="#" class="text-white fw-bold">Continue reading...</a></p>
+                        </div>
+                      </div>
+                    </div>
+                    
+                      <div  class="row mb-2">
+                        
+                        <div id="div_thum" class="col-md-6">
+                          <div id="contenido" class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative">
+                            <div class="col-auto d-none d-lg-block">
+                              <img  class="bd-placeholder-img" src="../source/imagenes/certificado.png" width="250" height="390" role="img" preserveAspectRatio="xMidYMid slice" focusable="false" >
+                             <!--
+                              <svg class="bd-placeholder-img" width="200" height="250" xmlns="http://www.w3.org/2000/svg" 
+                              role="img" aria-label="Placeholder: Thumbnail" preserveAspectRatio="xMidYMid slice" 
+                              focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="#55595c"/>
+                              <text x="50%" y="50%" fill="#eceeef" dy=".3em">Thumbnail</text></svg>
+                              -->
+                            </div>
+                            <div class="col p-4 d-flex flex-column position-static">
+                              <strong class="d-inline-block mb-2 text-primary">Certificaciones</strong>
+                              <h3 class="mb-0">Certificaciones Disponibles</h3>
+                              <div class="mb-1 text-body-secondary">Abril 2023</div>
+                              <ul>
+                                <li><a href="#" >Microsoft (MTA)</a></li>
+                                <li><a href="#" >Desarrollador certificado por Cloudera para Hadoop (CCDH)</a></li>
+                                <li><a href="#" >Servicios web de Amazon (AWS)</a></li>
+                                <li><a href="#" >Soluciones Azure certificadas por Microsoft</a></li>
+                                <li><a href="#" > Profesional certificado en seguridad en la nube (CCSP)</a></li>
+                              </ul>
+
+                              <p class="card-text mb-auto">Disponemos de diferentes certificaciones que pueden ser obtenidas por nuestros colaboraldres.</p>
+                              <a href="#" class="stretched-link">Más información...</a>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div id="div_thum" class="col-md-6">
+                          <div id="contenido" class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative">
+                            <div class="col-auto d-none d-lg-block">
+                              <img  class="bd-placeholder-img" src="../source/imagenes/seguridadlaboral.png" width="250" height="390" role="img" preserveAspectRatio="xMidYMid slice" focusable="false" placeholder="Seguridad">
+                              <!--
+                              <svg class="bd-placeholder-img" width="200" height="400" role="img" aria-label="Placeholder: Thumbnail" preserveAspectRatio="xMidYMid slice" focusable="false">
+                                <title>Placeholder</title>
+                                <rect width="100%" height="100%" fill="#55595c"/>
+                                <text x="50%" y="50%" fill="#eceeef" dy=".3em">Thumbnail</text>
+                              </svg>
+                              -->
+                            </div>
+                            <div class="col p-4 d-flex flex-column position-static">
+                              <strong class="d-inline-block mb-2 text-success">Seguridad Laboral</strong>
+                              <h3 class="mb-0">Procedimientos</h3>
+                              <div class="mb-1 text-body-secondary">Abril 2023</div>
+                              <ul class="text-success">
+                                <li><a class="text-success" href="#" >Seguridad en el lugar de trabajo</a></li>
+                                <li><a class="text-success" href="#" >Uso correcto de los equipos de trabajo</a></li>
+                                <li><a class="text-success" href="#" >Riesgos silenciosos</a></li>
+                                <li><a class="text-success" href="#" >Reducir el riesgo de caída o deslizamiento</a></li>
+                                <li><a class="text-success" href="#" >Pausas activas y cuidado de la salud</a></li>
+                              </ul>
+                              <p class="mb-auto">Mantengase informado sobre los procedimientos y nuevas publicaciones relacionadas a la seguridad laboral.</p>
+                              <a href="#" class="text-success">Más información...</a>
+                            </div>
+                          </div>
+                        </div>
+
+                      </div>
+                </div>
+                
+                <div class="container">
+                    <div class="row row-cols-1 row-cols-lg-3 align-items-stretch g-4 py-5">
+                        <div class="col">
+                          <div class="card card-cover h-100 overflow-hidden text-bg-dark rounded-4 shadow-lg" style="background-image: url('unsplash-photo-1.jpg');">
+                            <div class="d-flex flex-column h-100 p-5 pb-3 text-shadow-1 align-items-center">
+                              <a href="#">Politica -Trabajo en la oficina</a>
+                              <img id="imagen" src="../source/imagenes/oficinas.png" alt="Bootstrap" width="400" height="350" class="border border-white">
+                           </div>
+                          </div>
+                        </div>
+                  
+                        <div class="col">
+                          <div class="card card-cover h-100 overflow-hidden text-bg-dark rounded-4 shadow-lg" style="background-image: url('unsplash-photo-2.jpg');">
+                            <div class="d-flex flex-column h-100 p-5 pb-3 text-shadow-1 align-items-center">
+                              <a href="#">Politica -Trabajo desde casa</a>
+                              <img id="imagen" src="../source/imagenes/WFH.png" alt="Bootstrap" width="400" height="350" class="border border-white">   
+                            </div>
+                          </div>
+                        </div>
+                    
+                </div>   
+                
+                <div class="container">
+
+                    <div class="container px-4 py-5" id="featured-3">
+                        <!--<h2 class="pb-2 border-bottom">Columns with icons</h2>-->
+                        <div class="row g-4 py-5 row-cols-2 row-cols-lg-3">
+                          <div class="feature col">
+                            <div class="feature-icon d-inline-flex align-items-center justify-content-center text-bg-primary bg-gradient fs-2 mb-3">
+                              <svg class="bi" width="1em" height="1em"><use xlink:href="#collection"/></svg>
+                            </div>
+                            <h3 class="fs-2">Valores</h3>
+                            <p id="p">Dentro de los principales valores de la compañia estan: Integridad, respeto, inclusion, responsabilidad, entre otros. </p>
+                            <!--
+                            <p>
+                              <ul>
+                                <li>Integridad</li>
+                                <li>Seguridad</li>
+                                <li>Trabajo en equipo</li>
+                                <li>Igualdad e inclusion</li>
+                                <li>Respeto</li>
+                                <li>Calidad</li>
+                                <li>Honestidad</li>
+                              </ul>
+                            </p>
+                            -->
+                            <a href="#" class="icon-link">
+                              Lista de valores
+                              <svg class="bi"><use xlink:href="#chevron-right"/></svg>
+                            </a>
+                          </div>
+
+                          <div class="feature col">
+                            <div class="feature-icon d-inline-flex align-items-center justify-content-center text-bg-primary bg-gradient fs-2 mb-3">
+                              <svg class="bi" width="1em" height="1em"><use xlink:href="#people-circle"/></svg>
+                            </div>
+                            <h3 class="fs-2">Comunicados</h3>
+                            <p id="p">Como parte de la comunicacion con el personal, se habilita una seccion en la cual se mantienen los comunicados publicados anteriormente como tambien los nuevos comunicados de la gerencia.</p>
+                            <a href="#" class="icon-link">
+                              Ir a comunicados
+                              <svg class="bi"><use xlink:href="#chevron-right"/></svg>
+                            </a>
+                          </div>
+
+                          <div class="feature col">
+                            <div class="feature-icon d-inline-flex align-items-center justify-content-center text-bg-primary bg-gradient fs-2 mb-3">
+                              <svg class="bi" width="1em" height="1em"><use xlink:href="#toggles2"/></svg>
+                            </div>
+                            <h3 class="fs-2">Información importante</h3>
+                            <p id="p">Puede consultar la informacion sobre calendario de pagos de planilla, lista de feriados segun el país o calendario de implementaciones y/o realeses.</p>
+                            <a href="#" class="icon-link">
+                              Ir a Detalle
+                              <svg class="bi"><use xlink:href="#chevron-right"/></svg>
+                            </a>
+                          </div>
+
+                        </div>
+                      </div>
+                    
+                </div>   
+            </section>
+
+            <div class="row bg-light">
+              <div id="id_divFooter" class="container col-md-12">
+                <footer>
+                   <!-- Footer -->
+                    <footer class="text-center text-lg-start bg-light text-muted">
+                      <!-- Section: Social media -->
+                      <section class="d-flex justify-content-center justify-content-lg-between p-4 border-bottom">
+                        <!-- Left -->
+                        <div class="me-5 d-none d-lg-block">
+                          <span>Puedes contactarnos a través de: </span>
+                        </div>
+                        <!-- Left -->
+                        <!-- Right -->
+                        <!--https://www.bing.com/images/search?view=detailV2&thid=OSK.HERO63zKoSQdje1DN-RalyqXlAgxBa2shJpd-Yg-z38KGPw&mediaurl=https%3a%2f%2fmedia.gettyimages.com%2fphotos%2fcollection-of-round-popular-social-media-black-logos-picture-id660687774&exph=998&expw=1024&q=logotipo&FORM=IRPRST&selectedIndex=0&cbid=OSK.HERO63zKoSQdje1DN-RalyqXlAgxBa2shJpd-Yg-z38KGPw&cbn=KnowledgeCard&ajaxhist=0&ajaxserp=0-->
+                        <div>
+                          <a href="" class="me-4 text-reset">
+                            <i class="fab fa-facebook-f"> <img src="../source/imagenes/facebook.png" width="30" height="30" alt="facebook"></i>
+                          </a>
+                          <a href="" class="me-4 text-reset">
+                            <i class="fab fa-twitter"><img src="../source/imagenes/twitter.png" width="30" height="30" alt="twitter"></i>
+                          </a>
+                          <a href="" class="me-4 text-reset">
+                            <i class="fab fa-google"><img src="../source/imagenes/google.png" width="30" height="30" alt="google"></i>
+                          </a>
+                          <a href="" class="me-4 text-reset">
+                            <i class="fab fa-instagram"><img src="../source/imagenes/instagram.png" width="30" height="30" alt="instagram"></i>
+                          </a>
+                          <a href="" class="me-4 text-reset">
+                            <i class="fab fa-linkedin"><img src="../source/imagenes/linkedin.png" width="30" height="30" alt="linkedin"></i>
+                          </a>
+                          <a href="" class="me-4 text-reset">
+                            <i class="fab fa-github"><img src="../source/imagenes/github.png" width="30" height="30" alt="github"></i>
+                          </a>
+                        </div>
+
+                        <!-- Right -->
+                      </section>
+                      <!-- Section: Social media -->
+
+                      <!-- Section: Links  -->
+                      <section class="">
+                        <div class="container text-center text-md-start mt-5">
+                          <!-- Grid row -->
+                          <div class="row mt-3">
+                            <!-- Grid column -->
+                            <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+                              <!-- Content -->
+                              <h6 id="h6" class=" h6 text-uppercase fw-bold mb-4">
+                                <i class=" fas fa-gem me-3"></i>Soft 4 You
+                              </h6>
+                              <p>
+                                <img src="../source/imagenes/Logo2.png" alt="Logo" width="80" height="70">
+                              </p>
+                            </div>
+                            <!-- Grid column -->
+
+                            <!-- Grid column -->
+                            <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+                              <!-- Links -->
+                              <h6 id="h6" class="text-uppercase fw-bold mb-4">
+                                Productos
+                              </h6>
+                              <p>
+                                <a href="#!" class="text-reset">Asesoria</a>
+                              </p>
+                              <p>
+                                <a href="#!" class="text-reset">Desarrollo de sistemas</a>
+                              </p>
+                            </div>
+                            <!-- Grid column -->
+
+                            <!-- Grid column -->
+                            <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
+                              <!-- Links -->
+                              <h6 id="h6" class="text-uppercase fw-bold mb-4">
+                                Referencias
+                              </h6>
+                              <p>
+                                <a href="#!" class="text-reset">Numero 1</Link></a>
+                              </p>
+                              <p>
+                                <a href="#!" class="text-reset">Numero 2</a>
+                              </p>
+                            </div>
+                            <!-- Grid column -->
+
+                            <!-- Grid column -->
+                            <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+                              <!-- Links -->
+                              <h6 id="h6" class="text-uppercase fw-bold mb-4">Contacto</h6>
+                              <p><i class="fas fa-home me-3"></i> Cartago Costa Rica</p>
+                              <p>
+                                <i class="fas fa-envelope me-3"></i>
+                                info@example.com
+                              </p>
+                              <p><i class="fas fa-phone me-3"></i> UAM CR</p>
+                            </div>
+                            <!-- Grid column -->
+                          </div>
+                          <!-- Grid row -->
+                        </div>
+                      </section>
+                      <!-- Section: Links  -->
+
+                      <!-- Copyright -->
+                      <div class="text-center p-4" style="background-color: rgba(0, 0, 0, 0.05);">
+                        © 2023 Copyright:
+                        <a class="text-reset fw-bold" href="#">Proyecto Programación Avanzada</a>
+                        <!--
+                        <a class="text-reset fw-bold" href="https://mdbootstrap.com/">MDBootstrap.com</a>
+                        -->
+                      </div>
+                      <!-- Copyright -->
+                    </footer>
+                    <!-- Footer -->
+                </footer>
+              </div> 
+            </div>
+          </div>
+    </div>
+
+    <script src="../js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
