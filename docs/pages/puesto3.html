@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recursos Humanos</title>
+
+    <link href="../css/puesto1.css" rel ="stylesheet"/>
+</head>
+<body>
+    <header>
+            <h1>Recursos Humanos</h1>
+     
+    </header>
+
+    <div class="container" id="=content">
+       
+            <div class="item">
+                
+            <div class="item-text">
+                <h1>Requerimientos</h1>
+                <p>-Licenciatura en Administración o carrera afin</p>
+                <p>-Experiencia previa de 2 años en puesto similares</p>
+                <p>-Deseable conocimiento de Recursos Humanos </p>
+                <h1>Conocimientos</h1>
+                <p>-Reclutamiento y selección</p>
+                <p>-Administración de personal</p>
+                <p>-Relaciones laborales</p>
+            
+            </div>
+            </div>
+
+            <div class="item">
+                
+                <div class="item-text">
+                    <h1>Competencias</h1>
+                    <p>-Orientación a resultados</p>
+                    <p>-Liderazgo</p>
+                    <p>-Relaciones interpersonales</p>
+                    <h1>Manejo</h1>
+                    <p>-Conflictos laborales</p>
+                    <p>-Comunicación</p>
+                    <p>-Planificación</p>
+                
+                </div>
+                </div>
+
+    </div>
+    <article>
+        <a href="javascript:mailpage()">Enviar correo para aplicar a este puesto</a>
+    </article>
+
+    <script lang="javascript">
+        function mailpage()
+        {
+            mail_str = "mailto:info@trendystore.com?"+
+            document.title;
+
+            mail_str +=". Enlace: "+ location.href;
+            location.href = mail_str;
+        }
+
+    </script>
+
+</body>
+</html>

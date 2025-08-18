@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyecto#2-ProgramacionAvanzada</title>
+
+  <!--Referencias hojas de estilo-->
+  <link href="../css/bootstrap.min.css" rel="stylesheet" media="screen">
+
+  <script src="../js/jquery-3.6.4.min.js"></script>
+  <script src="../js/bootstrap.min.js"></script>
+  <script src="../js/popper.min.js"></script>
+  <script src="../js/funciones.js"></script>
+  <link href="../css/indexstyle.css" rel="stylesheet" />
+  <link href="../css/noticias.css" rel="stylesheet" />
+  <link href="../css/formulario.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="../css/contactos.css">
+  <script src="../js/jquery-3.6.4.min.js"></script>
+  <script src="../js/bootstrap.min.js"></script>
+  <script src="../js/popper.min.js"></script>
+  <script src="../js/contacto.js"></script>
+
+</head>
+
+<body>
+  <div class="main-wrapper" id="id_container" class="col-12 col-sm-8 col-md-6 col-lg-4 col-xl-2">
+    <header>
+      <nav class="navbar navbar-expand-lg bg-body-tertiary rounded col-12">
+        <div class="container-fluid col-12 row">
+          <div class="collapse navbar-collapse d-lg-flex col-12">
+            <a href="../index.html" class="d-inline-flex link-body-emphasis text-decoration-none  col-4 ">
+              <img id="id_logo" src="../source/imagenes/Logo.png" alt="Logo">
+            </a>
+
+            <ul id="ul_nav" class="navbar-nav justify-content-lg-center col-4">
+              <li><a href="inicio.html" class="nav-link px-2">Inicio</a></li>
+              <li><a href="Noticias.html" class="nav-link px-2">Noticias</a></li>
+              <li><a href="Solicitud.html" class="nav-link px-2">Solicitud</a></li>
+              <li><a href="Contactos.html" class="nav-link px-2" id="identificador">Contactos</a></li>
+              <li class="nav-item dropdown">
+                <a class="nav-link px-2 dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+                  Departamentos
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="Administracion.html">Administracion</a></li>
+                  <li><a class="dropdown-item" href="recursoshumanos.html">Recursos Humanos</a></li>
+                  <li><a class="dropdown-item" href="Tecnologia.html">Tecnologias de Informacion</a></li>
+                </ul>
+            </ul>
+
+            <div id="id_logindiv" class="d-flex flex-wrap nav col-4">
+              <form class="d-flex col-md-3" role="search">
+                <input id="id_input" class="form-control me-2" type="search" placeholder="Buscar" aria-label="Search">
+                <button id="id_btnBuscar" class="btn btn-outline-success" type="submit">Buscar</button>
+                <div class="dropdown text-end">
+                  <a id="id_imglogin" href="#" class="d-flex link-dark text-decoration-none dropdown-toggle"
+                    data-bs-toggle="dropdown" aria-expanded="false">
+                    <img src="../source/imagenes/login.png" alt="mdo" width="40" height="45" class="rounded-circle">
+                  </a>
+                  <ul class="dropdown-menu text-small col-md-2">
+                    <li><a class="dropdown-item" href="#">Configuracion</a></li>
+                    <li><a class="dropdown-item" href="#">Perfil</a></li>
+                    <li>
+                      <hr class="dropdown-divider">
+                    </li>
+                    <li><a class="dropdown-item" href="Login.html">Iniciar / Cerrar </a></li>
+                  </ul>
+                </div>
+              </form>
+            </div>
+
+          </div>
+        </div>
+      </nav>
+    </header>
+    <section>
+      <div class="contenedor-imagenes">
+        <div class="contacto">
+          <h2 class="nombre-contacto">Empleados</h2>
+          <img src="../source/imagenes/contact_empleado.png" alt="Empleado" class="imagen-contacto"
+            onclick="mostrarEmpleados()">
+          <div class="cla_emple" id="id_emple">
+            <ul id="ul_contacto">
+              <li>
+                <span class="encabezado">Nombre:</span>
+                <span class="dato">Daisy Marcano</span>
+              </li>
+              <li>
+                <span class="encabezado">Puesto:</span>
+                <span class="dato">Comunicación</span>
+              </li>
+              <li>
+                <span class="encabezado">Teléfono:</span>
+                <span class="dato">2555-1234</span>
+              </li>
+              <li>
+                <span class="encabezado">Email:</span>
+                <span class="dato">dama@gmail.com</span>
+              </li>
+            </ul>
+            <ul id="ul_contacto">
+              <li>
+                <span class="encabezado">Nombre:</span>
+                <span class="dato">Daisy Salguero</span>
+              </li>
+              <li>
+                <span class="encabezado">Puesto:</span>
+                <span class="dato">Infraestructura</span>
+              </li>
+              <li>
+                <span class="encabezado">Teléfono:</span>
+                <span class="dato">2555-5678</span>
+              </li>
+              <li>
+                <span class="encabezado">Email:</span>
+                <span class="dato">dasa@gmail.com</span>
+              </li>
+            </ul>
+            <ul id="ul_contacto">
+              <li>
+                <span class="encabezado">Nombre:</span>
+                <span class="dato">Edurne Fuentes</span>
+              </li>
+              <li>
+                <span class="encabezado">Puesto:</span>
+                <span class="dato">A. Desarrollo</span>
+              </li>
+              <li>
+                <span class="encabezado">Teléfono:</span>
+                <span class="dato">2555-2345</span>
+              </li>
+              <li>
+                <span class="encabezado">Email:</span>
+                <span class="dato">edfu@gmail.com</span>
+              </li>
+            </ul>
+            <ul id="ul_contacto">
+              <li>
+                <span class="encabezado">Nombre:</span>
+                <span class="dato">Eduardo Navarro</span>
+              </li>
+              <li>
+                <span class="encabezado">Puesto:</span>
+                <span class="dato">Director</span>
+              </li>
+              <li>
+                <span class="encabezado">Teléfono:</span>
+                <span class="dato">2555-3456</span>
+              </li>
+              <li>
+                <span class="encabezado">Email:</span>
+                <span class="dato">edna@gmail.com</span>
+              </li>
+            </ul>
+            <ul id="ul_contacto">
+              <li>
+                <span class="encabezado">Nombre:</span>
+                <span class="dato">Fernando Brenes</span>
+              </li>
+              <li>
+                <span class="encabezado">Puesto:</span>
+                <span class="dato">Técnico soft.</span>
+              </li>
+              <li>
+                <span class="encabezado">Teléfono:</span>
+                <span class="dato">2555-6789</span>
+              </li>
+              <li>
+                <span class="encabezado">Email:</span>
+                <span class="dato">febr@gmail.com</span>
+              </li>
+            </ul>
+            <ul id="ul_contacto">
+              <li>
+                <span class="encabezado">Nombre:</span>
+                <span class="dato">Juan Salinas</span>
+              </li>
+              <li>
+                <span class="encabezado">Puesto:</span>
+                <span class="dato">Analista prog.</span>
+              </li>
+              <li>
+                <span class="encabezado">Teléfono:</span>
+                <span class="dato">2555-7890</span>
+              </li>
+              <li>
+                <span class="encabezado">Email:</span>
+                <span class="dato">jusa@gmail.com</span>
+              </li>
+            </ul>
+            <ul id="ul_contacto">
+              <li>
+                <span class="encabezado">Nombre:</span>
+                <span class="dato">Lauren Marín</span>
+              </li>
+              <li>
+                <span class="encabezado">Puesto:</span>
+                <span class="dato">Auditor</span>
+              </li>
+              <li>
+                <span class="encabezado">Teléfono:</span>
+                <span class="dato">2555-9012</span>
+              </li>
+              <li>
+                <span class="encabezado">Email:</span>
+                <span class="dato">lama@gmail.com</span>
+              </li>
+            </ul>
+            <ul id="ul_contacto">
+              <li>
+                <span class="encabezado">Nombre:</span>
+                <span class="dato">Luis Salinas</span>
+              </li>
+              <li>
+                <span class="encabezado">Puesto:</span>
+                <span class="dato">Administracion</span>
+              </li>
+              <li>
+                <span class="encabezado">Teléfono:</span>
+                <span class="dato">2555-9882</span>
+              </li>
+              <li>
+                <span class="encabezado">Email:</span>
+                <span class="dato">lusa@gmail.com</span>
+              </li>
+            </ul>
+            <ul id="ul_contacto">
+              <li>
+                <span class="encabezado">Nombre:</span>
+                <span class="dato">Marco Brenes</span>
+              </li>
+              <li>
+                <span class="encabezado">Puesto:</span>
+                <span class="dato">Finanzas</span>
+              </li>
+              <li>
+                <span class="encabezado">Teléfono:</span>
+                <span class="dato">2555-9077</span>
+              </li>
+              <li>
+                <span class="encabezado">Email:</span>
+                <span class="dato">mabr@gmail.com</span>
+              </li>
+            </ul>
+            <ul id="ul_contacto">
+              <li>
+                <span class="encabezado">Nombre:</span>
+                <span class="dato">Miguel Salinas</span>
+              </li>
+              <li>
+                <span class="encabezado">Puesto:</span>
+                <span class="dato">Redes</span>
+              </li>
+              <li>
+                <span class="encabezado">Teléfono:</span>
+                <span class="dato">2555-1112</span>
+              </li>
+              <li>
+                <span class="encabezado">Email:</span>
+                <span class="dato">misa@gmail.com</span>
+              </li>
+            </ul>
+            <ul id="ul_contacto">
+              <li>
+                <span class="encabezado">Nombre:</span>
+                <span class="dato">Naomi Perez</span>
+              </li>
+              <li>
+                <span class="encabezado">Puesto:</span>
+                <span class="dato">Hardware</span>
+              </li>
+              <li>
+                <span class="encabezado">Teléfono:</span>
+                <span class="dato">2555-4412</span>
+              </li>
+              <li>
+                <span class="encabezado">Email:</span>
+                <span class="dato">naope@gmail.com</span>
+              </li>
+            </ul>
+            <ul id="ul_contacto">
+              <li>
+                <span class="encabezado">Nombre:</span>
+                <span class="dato">Pedro Rojas</span>
+              </li>
+              <li>
+                <span class="encabezado">Puesto:</span>
+                <span class="dato">Base de Datos</span>
+              </li>
+              <li>
+                <span class="encabezado">Teléfono:</span>
+                <span class="dato">2555-6987</span>
+              </li>
+              <li>
+                <span class="encabezado">Email:</span>
+                <span class="dato">pedr@gmail.com</span>
+              </li>
+            </ul>
+            <ul id="ul_contacto">
+              <li>
+                <span class="encabezado">Nombre:</span>
+                <span class="dato">Yordan Centeno</span>
+              </li>
+              <li>
+                <span class="encabezado">Puesto:</span>
+                <span class="dato">Dep. Contratación</span>
+              </li>
+              <li>
+                <span class="encabezado">Teléfono:</span>
+                <span class="dato">2555-0002</span>
+              </li>
+              <li>
+                <span class="encabezado">Email:</span>
+                <span class="dato">yoce@gmail.com</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="contacto">
+          <h2 class="nombre-contacto">Proveedores</h2>
+          <img src="../source/imagenes/contact_proveedor.png" alt="Proveedor" class="imagen-contacto"
+            onclick="mostrarProveedores()">
+          <div class="cla_prove" id="id_prove">
+            <ul id="ul_contacto">
+              <li>
+                <span class="encabezado">Nombre:</span>
+                <span class="dato">Agua</span>
+              </li>
+              <li>
+                <span class="encabezado">Empresa:</span>
+                <span class="dato">AyA</span>
+              </li>
+              <li>
+                <span class="encabezado">Teléfono:</span>
+                <span class="dato">2555-7765</span>
+              </li>
+              <li>
+                <span class="encabezado">Email:</span>
+                <span class="dato">agua@gmail.com</span>
+              </li>
+            </ul>
+            <ul id="ul_contacto">
+              <li>
+                <span class="encabezado">Nombre:</span>
+                <span class="dato">Electricidad</span>
+              </li>
+              <li>
+                <span class="encabezado">Empresa:</span>
+                <span class="dato">ICE</span>
+              </li>
+              <li>
+                <span class="encabezado">Teléfono:</span>
+                <span class="dato">2555-0000</span>
+              </li>
+              <li>
+                <span class="encabezado">Email:</span>
+                <span class="dato">ice@gmail.com</span>
+              </li>
+            </ul>
+            <ul id="ul_contacto">
+              <li>
+                <span class="encabezado">Nombre:</span>
+                <span class="dato">Oficina</span>
+              </li>
+              <li>
+                <span class="encabezado">Empresa:</span>
+                <span class="dato">Insumos S.A.</span>
+              </li>
+              <li>
+                <span class="encabezado">Teléfono:</span>
+                <span class="dato">2555-8765</span>
+              </li>
+              <li>
+                <span class="encabezado">Email:</span>
+                <span class="dato">ofic@gmail.com</span>
+              </li>
+            </ul>
+            <ul id="ul_contacto">
+              <li>
+                <span class="encabezado">Nombre:</span>
+                <span class="dato">Telefonía</span>
+              </li>
+              <li>
+                <span class="encabezado">Empresa:</span>
+                <span class="dato">Telefonos S.A.</span>
+              </li>
+              <li>
+                <span class="encabezado">Teléfono:</span>
+                <span class="dato">2555-4321</span>
+              </li>
+              <li>
+                <span class="encabezado">Email:</span>
+                <span class="dato">tel@gmail.com</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="contacto">
+          <h2 class="nombre-contacto">Clientes</h2>
+          <img src="../source/imagenes/contacto_cliente.png" alt="Cliente" class="imagen-contacto"
+            onclick="mostrarClientes()">
+          <div class="cla_cli" id="id_cli">
+            <ul id="ul_contacto">
+              <li>
+                <span class="encabezado">Nombre:</span>
+                <span class="dato">María Bravo</span>
+              </li>
+              <li>
+                <span class="encabezado">Teléfono:</span>
+                <span class="dato">8888-1112</span>
+              </li>
+              <li>
+                <span class="encabezado">Email:</span>
+                <span class="dato">mari@gmail.com</span>
+              </li>
+              <li>
+                <span class="encabezado">Dirección:</span>
+                <span class="dato">Cartago</span>
+              </li>
+            </ul>
+            <ul id="ul_contacto">
+              <li>
+                <span class="encabezado">Nombre:</span>
+                <span class="dato">Pedro Ramírez</span>
+              </li>
+
+              <li>
+                <span class="encabezado">Teléfono:</span>
+                <span class="dato">8888-2220</span>
+              </li>
+              <li>
+                <span class="encabezado">Email:</span>
+                <span class="dato">pedro@gmail.com</span>
+              </li>
+              <li>
+                <span class="encabezado">Dirección:</span>
+                <span class="dato">Heredia</span>
+              </li>
+            </ul>
+            <ul id="ul_contacto">
+              <li>
+                <span class="encabezado">Nombre:</span>
+                <span class="dato">Ana Rodríguez</span>
+              </li>
+              <li>
+                <span class="encabezado">Teléfono:</span>
+                <span class="dato">8888-4474</span>
+              </li>
+              <li>
+                <span class="encabezado">Email:</span>
+                <span class="dato">ana@gmail.com</span>
+              </li>
+              <li>
+                <span class="encabezado">Dirección:</span>
+                <span class="dato">San José</span>
+              </li>
+            </ul>
+            <ul id="ul_contacto">
+              <li>
+                <span class="encabezado">Nombre:</span>
+                <span class="dato">Carlos Sánchez</span>
+              </li>
+              <li>
+                <span class="encabezado">Teléfono:</span>
+                <span class="dato">8888-5855</span>
+              </li>
+              <li>
+                <span class="encabezado">Email:</span>
+                <span class="dato">carlos@gmail.com</span>
+              </li>
+              <li>
+                <span class="encabezado">Dirección:</span>
+                <span class="dato">Alajuela</span>
+              </li>
+            </ul>
+            <ul id="ul_contacto">
+              <li>
+                <span class="encabezado">Nombre:</span>
+                <span class="dato">Juan Solís</span>
+              </li>
+              <li>
+                <span class="encabezado">Teléfono:</span>
+                <span class="dato">8888-6606</span>
+              </li>
+              <li>
+                <span class="encabezado">Email:</span>
+                <span class="dato">juan@gmail.com</span>
+              </li>
+              <li>
+                <span class="encabezado">Dirección:</span>
+                <span class="dato">Puntarenas</span>
+              </li>
+            </ul>
+            <ul id="ul_contacto">
+              <li>
+                <span class="encabezado">Nombre:</span>
+                <span class="dato">Lucía Quesada</span>
+              </li>
+              <li>
+                <span class="encabezado">Teléfono:</span>
+                <span class="dato">8888-5515</span>
+              </li>
+              <li>
+                <span class="encabezado">Email:</span>
+                <span class="dato">luciaq@gmail.com</span>
+              </li>
+              <li>
+                <span class="encabezado">Dirección:</span>
+                <span class="dato">Limón</span>
+              </li>
+            </ul>
+            <ul id="ul_contacto">
+              <li>
+                <span class="encabezado">Nombre:</span>
+                <span class="dato">Valeria Ramírez</span>
+              </li>
+              <li>
+                <span class="encabezado">Teléfono:</span>
+                <span class="dato">8888-6626</span>
+              </li>
+              <li>
+                <span class="encabezado">Email:</span>
+                <span class="dato">vale@gmail.com</span>
+              </li>
+              <li>
+                <span class="encabezado">Dirección:</span>
+                <span class="dato">San José</span>
+              </li>
+            </ul>
+            <ul id="ul_contacto">
+              <li>
+                <span class="encabezado">Nombre:</span>
+                <span class="dato">Javier Serrano</span>
+              </li>
+              <li>
+                <span class="encabezado">Teléfono:</span>
+                <span class="dato">8888-7771</span>
+              </li>
+              <li>
+                <span class="encabezado">Email:</span>
+                <span class="dato">javiers@gmail.com</span>
+              </li>
+              <li>
+                <span class="encabezado">Dirección:</span>
+                <span class="dato">Alajuela</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="row bg-light">
+      <div id="id_divFooter" class="container col-md-12">
+        <footer>
+          <!-- Footer -->
+          <footer class="text-center text-lg-start bg-light text-muted">
+            <!-- Section: Social media -->
+            <section class="d-flex justify-content-center justify-content-lg-between p-4 border-bottom">
+              <!-- Left -->
+              <div class="me-5 d-none d-lg-block">
+                <span>Puedes contactarnos a través de: </span>
+              </div>
+              <!-- Left -->
+              <!-- Right -->
+              <!--https://www.bing.com/images/search?view=detailV2&thid=OSK.HERO63zKoSQdje1DN-RalyqXlAgxBa2shJpd-Yg-z38KGPw&mediaurl=https%3a%2f%2fmedia.gettyimages.com%2fphotos%2fcollection-of-round-popular-social-media-black-logos-picture-id660687774&exph=998&expw=1024&q=logotipo&FORM=IRPRST&selectedIndex=0&cbid=OSK.HERO63zKoSQdje1DN-RalyqXlAgxBa2shJpd-Yg-z38KGPw&cbn=KnowledgeCard&ajaxhist=0&ajaxserp=0-->
+              <div>
+                <a href="" class="me-4 text-reset">
+                  <i class="fab fa-facebook-f"> <img src="../source/imagenes/facebook.png" width="30" height="30"
+                      alt="facebook"></i>
+                </a>
+                <a href="" class="me-4 text-reset">
+                  <i class="fab fa-twitter"><img src="../source/imagenes/twitter.png" width="30" height="30"
+                      alt="twitter"></i>
+                </a>
+                <a href="" class="me-4 text-reset">
+                  <i class="fab fa-google"><img src="../source/imagenes/google.png" width="30" height="30"
+                      alt="google"></i>
+                </a>
+                <a href="" class="me-4 text-reset">
+                  <i class="fab fa-instagram"><img src="../source/imagenes/instagram.png" width="30" height="30"
+                      alt="instagram"></i>
+                </a>
+                <a href="" class="me-4 text-reset">
+                  <i class="fab fa-linkedin"><img src="../source/imagenes/linkedin.png" width="30" height="30"
+                      alt="linkedin"></i>
+                </a>
+                <a href="" class="me-4 text-reset">
+                  <i class="fab fa-github"><img src="../source/imagenes/github.png" width="30" height="30"
+                      alt="github"></i>
+                </a>
+              </div>
+
+              <!-- Right -->
+            </section>
+            <!-- Section: Social media -->
+
+            <!-- Section: Links  -->
+            <section class="">
+              <div class="container text-center text-md-start mt-5">
+                <!-- Grid row -->
+                <div class="row mt-3">
+                  <!-- Grid column -->
+                  <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+                    <!-- Content -->
+                    <h6 id="h6" class=" h6 text-uppercase fw-bold mb-4">
+                      <i class=" fas fa-gem me-3"></i>Soft 4 You
+                    </h6>
+                    <p>
+                      <img src="../source/imagenes/Logo2.png" alt="Logo" width="80" height="70">
+                    </p>
+                  </div>
+                  <!-- Grid column -->
+
+                  <!-- Grid column -->
+                  <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+                    <!-- Links -->
+                    <h6 id="h6" class="text-uppercase fw-bold mb-4">
+                      Productos
+                    </h6>
+                    <p>
+                      <a href="#!" class="text-reset">Asesoria</a>
+                    </p>
+                    <p>
+                      <a href="#!" class="text-reset">Desarrollo de sistemas</a>
+                    </p>
+                  </div>
+                  <!-- Grid column -->
+
+                  <!-- Grid column -->
+                  <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
+                    <!-- Links -->
+                    <h6 id="h6" class="text-uppercase fw-bold mb-4">
+                      Referencias
+                    </h6>
+                    <p>
+                      <a href="#!" class="text-reset">2222-1111</Link></a>
+                    </p>
+                    <p>
+                      <a href="#!" class="text-reset">2222-3333</a>
+                    </p>
+                  </div>
+                  <!-- Grid column -->
+
+                  <!-- Grid column -->
+                  <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+                    <!-- Links -->
+                    <h6 id="h6" class="text-uppercase fw-bold mb-4">Contacto</h6>
+                    <p><i class="fas fa-home me-3"></i> Cartago Costa Rica</p>
+                    <p>
+                      <i class="fas fa-envelope me-3"></i>
+                      soft4you@gmail.com
+                    </p>
+                    <p><i class="fas fa-phone me-3"></i> UAM CR</p>
+                  </div>
+                  <!-- Grid column -->
+                </div>
+                <!-- Grid row -->
+              </div>
+            </section>
+            <!-- Section: Links  -->
+
+            <!-- Copyright -->
+            <div class="text-center p-4" style="background-color: rgba(0, 0, 0, 0.05);">
+              © 2023 Copyright:
+              <a class="text-reset fw-bold" href="#">Proyecto Programación Avanzada</a>
+              <!--
+                        <a class="text-reset fw-bold" href="https://mdbootstrap.com/">MDBootstrap.com</a>
+                        -->
+            </div>
+            <!-- Copyright -->
+          </footer>
+          <!-- Footer -->
+        </footer>
+      </div>
+    </div>
+  </div>
+
+
+  <script src="../js/bootstrap.bundle.min.js"></script>
+  <!--<script src="../js/bootstrap2.bundle.min.js"></script>-->
+
+</body>
+
+</html>

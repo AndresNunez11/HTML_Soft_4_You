@@ -1,0 +1,162 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*Pagina principal*/
+/*Elementos principalesn de la pagina */
+body
+{
+    color: #181818; 
+    overflow: hidden;
+    font-family: 'Muli', sans-serif;
+    font-weight: 300;
+    color: var(--primary); 
+    overflow-y: scroll;    
+}
+
+
+nav
+{
+  display: middle;
+  margin: 0px;
+  width: 100%;
+  background-color: var(--grey);
+  border-right-color: #181818;
+  padding-left: 1px ;
+}
+
+#id_logo
+{
+    padding: 5px;
+    width: 150px;
+    height: 90px;
+}
+
+#ul_nav
+{
+  margin-left: -400px;
+  margin-right: 50px;
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: center;
+}
+
+#id_input
+{
+    width: 150px;
+}
+
+#divrow
+{
+    background-color: var(--grey);
+}
+
+header
+{
+    display: inline-block;
+    height: 70px;  
+    width: 2000px;
+    background-color: var(--grey);
+}
+
+#noticias
+{
+    color: black;
+    font-size: large;
+    font-weight: bold;
+}
+
+
+
+/*header*/
+
+
+
+
+
+
+/*Estilo de tarjetas*/
+#container
+{
+    width: 100%;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 3em;
+    margin-bottom: 3em;
+    display: grid;
+    grid-template-columns: repeat(2, 2fr);
+    grid-gap: 20px;
+}
+
+.item
+{
+    width: 80%;
+    display: inline-block;
+    background-color: rgba(255, 255, 255, 0.8);
+    cursor: pointer;
+    transition: all 350ms;
+    border-radius: 5px;
+    position: relative;
+}
+
+.item:hover
+{
+    transform: scale(1.05);
+}
+
+.item::after
+{
+    content: "";
+    background-color: rgba(131, 134, 135, 0.1);
+    width: 90%;
+    height: 90%;
+    position: absolute;
+    top: 0;
+    left:0 ;
+    transform: scale(0);
+    transition: all 350ms;
+    opacity: 0;
+}
+    
+.item:hover::after
+{
+    opacity: 1;
+    transform: scale(1);
+    text-decoration: none;
+}
+.item-text
+{
+    color: rgb(16, 15, 15);
+    padding: 1em;
+    text-align: center;
+    font-size: 1em;
+}
+.item-img
+{
+    width: 100%;
+    height: 200px;
+    display:block;
+    border-radius: 5px;
+}
+@media screen and (min-width: 590px)
+{
+    .container
+    {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media screen and (min-width: 960px)
+{
+    .container
+    {
+        grid-template-columns: repeat(3,1fr);
+    }
+}
+
+

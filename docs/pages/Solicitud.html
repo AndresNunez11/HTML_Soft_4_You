@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicios</title>
+  <!--Referencias hojas de estilo-->
+  <link href="../css/bootstrap.min.css" rel="stylesheet" media="screen">
+
+  <script src="../js/jquery-3.6.4.min.js"></script>
+  <script src="../js/bootstrap.min.js"></script>
+  <script src="../js/popper.min.js"></script>
+  <script src="../js/funciones.js"></script>
+  <link href="../css/indexstyle.css" rel="stylesheet"/>
+ <link href="../css/formulario.css" rel="stylesheet" />
+
+</head>
+
+<body>
+  <div class="main-wrapper" id="id_container" class="col-12 col-sm-8 col-md-6 col-lg-4 col-xl-2">
+  <header>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary rounded col-12">
+      <div class="container-fluid col-12 row">
+        <div class="collapse navbar-collapse d-lg-flex col-12">
+          <a href="../index.html" class="d-inline-flex link-body-emphasis text-decoration-none  col-4 ">
+            <img id="id_logo" src="../source/imagenes/Logo.png" alt="Logo">
+          </a>
+
+          <ul id="ul_nav" class="navbar-nav justify-content-lg-center col-4">
+            <li><a href="inicio.html" class="nav-link px-2" >Inicio</a></li>
+            <li><a href="Noticias.html" class="nav-link px-2" >Noticias</a></li>
+            <li><a href="Solicitud.html" class="nav-link px-2" id="identificador">Solicitud</a></li>
+            <li><a href="Contactos.html" class="nav-link px-2">Contactos</a></li>
+            <li class="nav-item dropdown">
+                <a class="nav-link px-2 dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+                  Departamentos
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="Administracion.html">Administracion</a></li>
+                  <li><a class="dropdown-item" href="recursoshumanos.html">Recursos Humanos</a></li>
+                  <li><a class="dropdown-item" href="Tecnologia.html">Tecnologias de Informacion</a></li>
+                </ul>
+            </ul>
+
+          <div id="id_logindiv" class="d-flex flex-wrap nav col-4">
+            <form class="d-flex col-md-3" role="search">
+              <input id="id_input" class="form-control me-2" type="search" placeholder="Buscar" aria-label="Search">
+              <button id="id_btnBuscar" class="btn btn-outline-success" type="submit">Buscar</button>
+              <div class="dropdown text-end">
+                <a id="id_imglogin" href="#" class="d-flex link-dark text-decoration-none dropdown-toggle"
+                  data-bs-toggle="dropdown" aria-expanded="false">
+                  <img src="../source/imagenes/login.png" alt="mdo" width="40" height="45" class="rounded-circle">
+                </a>
+                <ul class="dropdown-menu text-small col-md-2">
+                  <li><a class="dropdown-item" href="#">Configuracion</a></li>
+                  <li><a class="dropdown-item" href="#">Perfil</a></li>
+                  <li>
+                    <hr class="dropdown-divider">
+                  </li>
+                  <li><a class="dropdown-item" href="Login.html">Iniciar / Cerrar </a></li>
+                </ul>
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </nav>
+  </header>
+  <!--Formulario-->
+  <div id="id_contenido" class="container col-md-12 col-sm-12 flex-wrap">
+    <div id="div_prin">
+      <form  id="solicitud" class="col-12">
+        <h2>Solicitud de Vacaciones</h2>
+        <div id="div_form">
+          <label for="nombre">Nombre completo:</label>
+          <input type="text" id="nombre" name="nombre" required>
+        </div>
+        <div id="div_form">
+          <label for="nombre">Nombre del puesto:</label>
+          <input type="text" id="puesto" name="puesto" required>
+        </div>
+        <div id="div_form">
+          <label for="nombre">Días solicitados</label>
+          <input type="text" id="dias" name="dias" required>
+        </div>
+        <div id="div_form">
+          <label for="correo">Correo electrónico:</label>
+          <input type="email" id="correo" name="correo" required>
+        </div>
+        <div id="div_form">
+          <label for="fecha-inicio">Fecha de inicio:</label>
+          <input type="date" id="fecha-inicio" name="fecha-inicio" required>
+        </div>
+        <div id="div_form">
+          <label for="fecha-fin">Fecha de fin:</label>
+          <input type="date" id="fecha-fin" name="fecha-fin" required>
+        </div>
+        <div id="div_form">
+          <label for="motivo">Motivo de la solicitud:</label>
+          <textarea id="motivo" name="motivo" rows="4" required></textarea>
+        </div>
+        <div class="botones">
+          <button type="button" onclick="window.location.href = 'index.html'">Regresar</button>
+          <button type="submit">Enviar solicitud</button>
+
+        </div>
+    </div>
+    </form>
+  </div>
+  <!--Fin formulario-->
+
+  <div class="row bg-light">
+    <div id="id_divFooter" class="container col-md-12">
+      <footer>
+        <!-- Footer -->
+        <footer class="text-center text-lg-start bg-light text-muted">
+          <!-- Section: Social media -->
+          <section class="d-flex justify-content-center justify-content-lg-between p-4 border-bottom">
+            <!-- Left -->
+            <div class="me-5 d-none d-lg-block">
+              <span>Puedes contactarnos a través de: </span>
+            </div>
+            <!-- Left -->
+            <!-- Right -->
+            <!--https://www.bing.com/images/search?view=detailV2&thid=OSK.HERO63zKoSQdje1DN-RalyqXlAgxBa2shJpd-Yg-z38KGPw&mediaurl=https%3a%2f%2fmedia.gettyimages.com%2fphotos%2fcollection-of-round-popular-social-media-black-logos-picture-id660687774&exph=998&expw=1024&q=logotipo&FORM=IRPRST&selectedIndex=0&cbid=OSK.HERO63zKoSQdje1DN-RalyqXlAgxBa2shJpd-Yg-z38KGPw&cbn=KnowledgeCard&ajaxhist=0&ajaxserp=0-->
+            <div>
+              <a href="" class="me-4 text-reset">
+                <i class="fab fa-facebook-f"> <img src="../source/imagenes/facebook.png" width="30" height="30"
+                    alt="facebook"></i>
+              </a>
+              <a href="" class="me-4 text-reset">
+                <i class="fab fa-twitter"><img src="../source/imagenes/twitter.png" width="30" height="30"
+                    alt="twitter"></i>
+              </a>
+              <a href="" class="me-4 text-reset">
+                <i class="fab fa-google"><img src="../source/imagenes/google.png" width="30" height="30"
+                    alt="google"></i>
+              </a>
+              <a href="" class="me-4 text-reset">
+                <i class="fab fa-instagram"><img src="../source/imagenes/instagram.png" width="30" height="30"
+                    alt="instagram"></i>
+              </a>
+              <a href="" class="me-4 text-reset">
+                <i class="fab fa-linkedin"><img src="../source/imagenes/linkedin.png" width="30" height="30"
+                    alt="linkedin"></i>
+              </a>
+              <a href="" class="me-4 text-reset">
+                <i class="fab fa-github"><img src="../source/imagenes/github.png" width="30" height="30"
+                    alt="github"></i>
+              </a>
+            </div>
+
+            <!-- Right -->
+          </section>
+          <!-- Section: Social media -->
+
+          <!-- Section: Links  -->
+          <section class="">
+            <div class="container text-center text-md-start mt-5">
+              <!-- Grid row -->
+              <div class="row mt-3">
+                <!-- Grid column -->
+                <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+                  <!-- Content -->
+                  <h6 id="h6" class=" h6 text-uppercase fw-bold mb-4">
+                    <i class=" fas fa-gem me-3"></i>Soft 4 You
+                  </h6>
+                  <p>
+                    <img src="../source/imagenes/Logo2.png" alt="Logo" width="80" height="70">
+                  </p>
+                </div>
+                <!-- Grid column -->
+
+                <!-- Grid column -->
+                <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+                  <!-- Links -->
+                  <h6 id="h6" class="text-uppercase fw-bold mb-4">
+                    Productos
+                  </h6>
+                  <p>
+                    <a href="#!" class="text-reset">Asesoria</a>
+                  </p>
+                  <p>
+                    <a href="#!" class="text-reset">Desarrollo de sistemas</a>
+                  </p>
+                </div>
+                <!-- Grid column -->
+
+                <!-- Grid column -->
+                <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
+                  <!-- Links -->
+                  <h6 id="h6" class="text-uppercase fw-bold mb-4">
+                    Referencias
+                  </h6>
+                  <p>
+                    <a href="#!" class="text-reset">2222-1111</Link></a>
+                  </p>
+                  <p>
+                    <a href="#!" class="text-reset">2222-3333</a>
+                  </p>
+                </div>
+                <!-- Grid column -->
+
+                <!-- Grid column -->
+                <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+                  <!-- Links -->
+                  <h6 id="h6" class="text-uppercase fw-bold mb-4">Contacto</h6>
+                  <p><i class="fas fa-home me-3"></i> Cartago Costa Rica</p>
+                  <p>
+                    <i class="fas fa-envelope me-3"></i>
+                    soft4you@gmail.com
+                  </p>
+                  <p><i class="fas fa-phone me-3"></i> UAM CR</p>
+                </div>
+                <!-- Grid column -->
+              </div>
+              <!-- Grid row -->
+            </div>
+          </section>
+          <!-- Section: Links  -->
+
+          <!-- Copyright -->
+          <div class="text-center p-4" style="background-color: rgba(0, 0, 0, 0.05);">
+            © 2023 Copyright:
+            <a class="text-reset fw-bold" href="#">Proyecto Programación Avanzada</a>
+            <!--
+                        <a class="text-reset fw-bold" href="https://mdbootstrap.com/">MDBootstrap.com</a>
+                        -->
+          </div>
+          <!-- Copyright -->
+        </footer>
+        <!-- Footer -->
+      </footer>
+    </div>
+  </div>
+  </div>
+   <script src="../js/bootstrap.bundle.min.js"></script>
+  <!--<script src="../js/bootstrap2.bundle.min.js"></script>-->
+</body>
+
+</html>

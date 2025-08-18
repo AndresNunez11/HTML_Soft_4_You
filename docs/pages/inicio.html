@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyecto#2-ProgramacionAvanzada</title>
+
+  <!--Referencias hojas de estilo-->
+  <link href="../css/bootstrap.min.css" rel="stylesheet" media="screen">
+
+  <script src="../js/jquery-3.6.4.min.js"></script>
+  <script src="../js/bootstrap.min.js"></script>
+  <script src="../js/popper.min.js"></script>
+  <script src="../js/funciones.js"></script>
+  <link href="../css/indexstyle.css" rel="stylesheet"
+ />
+</head>
+
+<body>
+  <div class="main-wrapper" id="id_container" class="col-12 col-sm-8 col-md-6 col-lg-4 col-xl-2">
+    <header>
+      <nav class="navbar navbar-expand-lg bg-body-tertiary rounded col-12">
+        <div class="container-fluid col-12 row"> 
+          <div class="collapse navbar-collapse d-lg-flex col-12" >
+            <a href="../index.html" class="d-inline-flex link-body-emphasis text-decoration-none  col-4 ">
+              <img id="id_logo" src="../source/imagenes/Logo.png" alt="Logo" >
+            </a>
+
+            <ul id="ul_nav" class="navbar-nav justify-content-lg-center col-4">
+              <li><a href="inicio.html" class="nav-link px-2" id="identificador">Inicio</a></li>
+              <li><a href="Noticias.html" class="nav-link px-2">Noticias</a></li>
+              <li><a href="Solicitud.html" class="nav-link px-2">Solicitud</a></li>
+              <li><a href="Contactos.html" class="nav-link px-2">Contactos</a></li>
+              <li class="nav-item dropdown">
+                <a class="nav-link px-2 dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+                  Departamentos
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="Administracion.html">Administracion</a></li>
+                  <li><a class="dropdown-item" href="recursoshumanos.html">Recursos Humanos</a></li>
+                  <li><a class="dropdown-item" href="Tecnologia.html">Tecnologias de Informacion</a></li>
+                </ul>
+            </ul>
+
+            <div id="id_logindiv" class="d-flex flex-wrap nav col-4">
+              <form class="d-flex col-md-3" role="search">
+                <input id="id_input" class="form-control me-2" type="search" placeholder="Buscar" aria-label="Search">
+                <button id="id_btnBuscar" class="btn btn-outline-success" type="submit">Buscar</button>
+                <div class="dropdown text-end">
+                  <a id="id_imglogin" href="#" class="d-flex link-dark text-decoration-none dropdown-toggle"
+                    data-bs-toggle="dropdown" aria-expanded="false">
+                    <img src="../source/imagenes/login.png" alt="mdo" width="40" height="45" class="rounded-circle">
+                  </a>
+                  <ul class="dropdown-menu text-small col-md-2">
+                    <li><a class="dropdown-item" href="#">Configuracion</a></li>
+                    <li><a class="dropdown-item" href="#">Perfil</a></li>
+                    <li>
+                      <hr class="dropdown-divider">
+                    </li>
+                    <li><a class="dropdown-item" href="Login.html">Iniciar / Cerrar </a></li>
+                  </ul>
+                </div>
+              </form>
+            </div>
+
+          </div>
+        </div>
+      </nav>
+    </header>
+
+
+    <section>
+      <div id="id_contenido" class="container col-md-12 col-sm-12 flex-wrap">
+        <div class="row mt-5">
+          <div class="p-4 p-md-5 mb-4 rounded text-bg-dark">
+            <div class="col-md-10 px-0">
+              <h1 class="h1 display-4 fst-italic">Soft 4 You</h1>
+              <h3 class=" h3 display-4 fst-italic">Desarrollo de software a medida</h3>
+              <p id="pb" class="lead my-3">Nuestro personal está especializado en diseñar y desarrollar programas de
+                gestión o software a medida,
+                según necesidades, intereses, sector de actividad, número de usuarios, etc.:
+                Programas para gestionar la actividad comercial, RRHH, de gestión documental, de control de procesos,
+                gestión integral de empresas, gestión de departamentos</p>
+              <p class="lead mb-0"><a href="#" class="text-white fw-bold">Continue reading...</a></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="row mb-2">
+
+          <div id="div_thum" class="col-md-6">
+            <div id="contenido"
+              class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative">
+              <div class="col-auto d-none d-lg-block">
+                <img class="bd-placeholder-img" src="../source/imagenes/certificado.png" width="250" height="390"
+                  role="img" preserveAspectRatio="xMidYMid slice" focusable="false">
+                <!--
+                              <svg class="bd-placeholder-img" width="200" height="250" xmlns="http://www.w3.org/2000/svg" 
+                              role="img" aria-label="Placeholder: Thumbnail" preserveAspectRatio="xMidYMid slice" 
+                              focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="#55595c"/>
+                              <text x="50%" y="50%" fill="#eceeef" dy=".3em">Thumbnail</text></svg>
+                              -->
+              </div>
+              <div class="col p-4 d-flex flex-column position-static">
+                <strong class="d-inline-block mb-2 text-primary">Certificaciones</strong>
+                <h3 class="mb-0">Certificaciones Disponibles</h3>
+                <div class="mb-1 text-body-secondary">Abril 2023</div>
+                <ul>
+                  <li><a
+                      href="https://support.microsoft.com/es-es/topic/obtenga-una-certificaci%C3%B3n-microsoft-technology-associate-mta-357215d0-31ce-0620-feba-1bb60165b770"
+                      target="_blank">Microsoft (MTA)</a></li>
+                  <li><a href="https://certic.um.es/web/certic/cloudera-ccdh" target="_blank">Desarrollador
+                      certificado por Cloudera para Hadoop (CCDH)</a></li>
+                  <li><a href="https://aws.amazon.com/es/certification/certification-prep/" target="_blank">Servicios
+                      web de Amazon (AWS)</a></li>
+                  <li><a
+                      href="https://www.theknowledgeacademy.com/cr/offers/microsoft-azure-certification-training-courses/?utm_term=Microsoft%20Azure%20certification&utm_campaign=%5BMicrosoft+Azure%5D%5BCosta+Rica%5D&utm_source=bing&utm_medium=ppc&hsa_acc=7812590203&hsa_cam=15507241423&hsa_grp=1308419196619180&hsa_ad=&hsa_src=o&hsa_tgt=kwd-81776386387717:loc-48&hsa_kw=Microsoft%20Azure%20certification&hsa_mt=p&hsa_net=adwords&hsa_ver=3&utm_content=%5BAzure%5D%5BMicrosoft%20Certification%5D"
+                      target="_blank">Soluciones Azure certificadas por Microsoft</a></li>
+                  <li><a href="https://academy.isecauditors.com/certificacion-ccsp" target="_blank"> Profesional
+                      certificado en seguridad en la nube (CCSP)</a></li>
+                </ul>
+
+                <p class="card-text mb-auto">Disponemos de diferentes certificaciones que pueden ser obtenidas por
+                  nuestros colaboraldres.</p>
+                <a href="../Pages/Noticias.html" class="stretched-link">Más información...</a>
+              </div>
+            </div>
+          </div>
+
+          <div id="div_thum" class="col-md-6">
+            <div id="contenido"
+              class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative">
+              <div class="col-auto d-none d-lg-block">
+                <img class="bd-placeholder-img" src="../source/imagenes/seguridadlaboral.png" width="250" height="390"
+                  role="img" preserveAspectRatio="xMidYMid slice" focusable="false" placeholder="Seguridad">
+                <!--
+                              <svg class="bd-placeholder-img" width="200" height="400" role="img" aria-label="Placeholder: Thumbnail" preserveAspectRatio="xMidYMid slice" focusable="false">
+                                <title>Placeholder</title>
+                                <rect width="100%" height="100%" fill="#55595c"/>
+                                <text x="50%" y="50%" fill="#eceeef" dy=".3em">Thumbnail</text>
+                              </svg>
+                              -->
+              </div>
+              <div class="col p-4 d-flex flex-column position-static">
+                <strong class="d-inline-block mb-2 text-success">Seguridad Laboral</strong>
+                <h3 class="mb-0">Procedimientos</h3>
+                <div class="mb-1 text-body-secondary">Abril 2023</div>
+                <ul class="text-success">
+                  <li><a class="text-success" href="#">Seguridad en el lugar de trabajo</a></li>
+                  <li><a class="text-success" href="#">Uso correcto de los equipos de trabajo</a></li>
+                  <li><a class="text-success" href="#">Riesgos silenciosos</a></li>
+                  <li><a class="text-success" href="#">Reducir el riesgo de caída o deslizamiento</a></li>
+                  <li><a class="text-success" href="#">Pausas activas y cuidado de la salud</a></li>
+                </ul>
+                <p class="mb-auto">Mantengase informado sobre los procedimientos y nuevas publicaciones relacionadas a
+                  la seguridad laboral.</p>
+                <a href="../Pages/Noticias.html" class="text-success">Más información...</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="row row-cols-1 row-cols-lg-3 align-items-stretch g-4 py-5">
+          <div class="col">
+            <div class="card card-cover h-100 overflow-hidden text-bg-dark rounded-4 shadow-lg"
+              style="background-image: url('unsplash-photo-1.jpg');">
+              <div class="d-flex flex-column h-100 p-5 pb-3 text-shadow-1 align-items-center">
+                <a href="../source/Documentos/PoliticaOficina.pdf" target="_blank">Politica -Trabajo en la oficina</a>
+                <img id="imagen" src="../source/imagenes/oficinas.png" alt="Bootstrap" width="400" height="350"
+                  class="border border-white">
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card card-cover h-100 overflow-hidden text-bg-dark rounded-4 shadow-lg"
+              style="background-image: url('unsplash-photo-2.jpg');">
+              <div class="d-flex flex-column h-100 p-5 pb-3 text-shadow-1 align-items-center">
+                <a href="../source/Documentos/PoliticaTeletrabajo.pdf" target="_blank">Politica -Trabajo desde
+                  casa</a>
+                <img id="imagen" src="../source/imagenes/WFH.png" alt="Bootstrap" width="400" height="350"
+                  class="border border-white">
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="container">
+
+          <div class="container px-4 py-5" id="featured-3">
+            <!--<h2 class="pb-2 border-bottom">Columns with icons</h2>-->
+            <div class="row g-4 py-5 row-cols-2 row-cols-lg-3">
+              <div class="feature col">
+                <div
+                  class="feature-icon d-inline-flex align-items-center justify-content-center text-bg-primary bg-gradient fs-2 mb-3">
+                  <svg class="bi" width="1em" height="1em">
+                    <use xlink:href="#collection" />
+                  </svg>
+                </div>
+                <h3 class="fs-2">Valores</h3>
+                <p id="p">Dentro de los principales valores de la compañia estan: Integridad, respeto, inclusion,
+                  responsabilidad, entre otros. </p>
+                <a href="#" class="icon-link" data-toggle="modal" data-target="#mymodal">
+                  Lista de valores
+                  <svg class="bi">
+                    <use xlink:href="#chevron-right" />
+                  </svg>
+                </a>
+              </div>
+
+              <!--Ventana Modal -- Valores -->
+              <div class="modal" id="mymodal">
+                <div class="modal-dialog">
+                  <div class="modal-content">
+                    <!--Cabecera Modal-->
+                    <div class="modal-header justify-content-center" id="headerModal">
+                      <img src="../source/imagenes/Logo.png" alt="Logo" id="imgenModal">
+                      <h4 class="modal-title"> Valores de la Empresa</h4>
+                      <button type="button" class="close" data-dismiss="modal">
+                        &times;</button>
+                    </div>
+                    <!--Cuerpo de ventana Modal-->
+                    <div class="modal-body">
+                      <div class="container justify-content-center">
+                        <figure>
+                          <img data-placement="text-center" class="img-thumbnail" src="../source/imagenes/Valores.png"
+                            alt="LogoValores" />
+                          <figcaption>
+                            <p>
+                            <ul id="listaModal">
+                              <a id="btnModal" type="button"
+                                class="flex-wrap btn-primary text-decoration-none text-uppercase text-white p-1">Integridad</a>
+                              <a id="btnModal" type="button"
+                                class="flex-wrap btn-primary text-decoration-none text-uppercase text-white p-1">Seguridad</a>
+                              <a id="btnModal" type="button"
+                                class="flex-wrap btn-primary text-decoration-none text-uppercase text-white p-1">Trabajo
+                                en equipo</a>
+                              <a id="btnModal" type="button"
+                                class="flex-wrap btn-primary text-decoration-none text-uppercase text-white p-1">Respeto</a>
+                              <a id="btnModal" type="button"
+                                class="flex-wrap btn-primary text-decoration-none text-uppercase text-white p-1">Calidad</a>
+                              <a id="btnModal" type="button"
+                                class="flex-wrap btn-primary text-decoration-none text-uppercase text-white p-1">Honestidad</a>
+                              <a id="btnModal" type="button"
+                                class="flex-wrap btn-primary text-decoration-none text-uppercase text-white p-1">Equidad</a>
+                              <a id="btnModal" type="button"
+                                class="flex-wrap btn-primary text-decoration-none text-uppercase text-white p-1">Compromiso</a>
+                              <a id="btnModal" type="button"
+                                class="flex-wrap btn-primary text-decoration-none text-uppercase text-white p-1">Solidaridad</a>
+                              <a id="btnModal" type="button"
+                                class="flex-wrap btn-primary text-decoration-none text-uppercase text-white p-1">Creatividad</a>
+                            </ul>
+                            </p>
+                          </figcaption>
+                        </figure>
+                      </div>
+                    </div>
+                    <!--Pie de MOdal-->
+                    <div id="footer-Modal" class="modal-footer">
+                      <button type="button" class="btn-danger" data-dismiss="modal">cerrar</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!--Cierre Modal --Valores -->
+
+
+              <div class="feature col">
+                <div
+                  class="feature-icon d-inline-flex align-items-center justify-content-center text-bg-primary bg-gradient fs-2 mb-3">
+                  <svg class="bi" width="1em" height="1em">
+                    <use xlink:href="#people-circle" />
+                  </svg>
+                </div>
+                <h3 class="fs-2">Comunicados</h3>
+                <p id="p">Como parte de la comunicacion con el personal, se habilita una seccion en la cual se
+                  mantienen los comunicados publicados anteriormente como tambien los nuevos comunicados de la
+                  gerencia.</p>
+                <a href="#" class="icon-link" data-toggle="modal" data-target="#mymodal2">
+                  Ir a comunicados
+                  <svg class="bi">
+                    <use xlink:href="#chevron-right" />
+                  </svg>
+                </a>
+              </div>
+              <!--Ventana Modal -- Comunicados -->
+              <div class="modal" id="mymodal2">
+                <div class="modal-dialog">
+                  <div class="modal-content">
+                    <!--Cabecera Modal-->
+                    <div class="modal-header justify-content-center" id="headerModal">
+                      <img src="../source/imagenes/Logo.png" alt="Logo" id="imgenModal">
+                      <h4 class="modal-title"> Comunicados</h4>
+                      <button type="button" class="close" data-dismiss="modal">
+                        &times;</button>
+                    </div>
+                    <!--Cuerpo de ventana Modal-->
+                    <div class="modal-body">
+                      <div class="container justify-content-center">
+                        <figure>
+                          <img data-placement="text-center" class="img-thumbnail"
+                            src="../source/imagenes/comunicado.png" alt="LogoValores" />
+                          <figcaption>
+                            <p>
+                            <ul id="listaModal">
+                              <li><a href="../source/Documentos/Comunicado1.pdf" target="_blank"> Cominicado
+                                  organizacional 1 / 01-04-2023</a></li>
+                              <li><a href="../source/Documentos/Comunicado2.pdf" target="_blank"> Cominicado
+                                  organizacional 2 / 05-04-2023</a></li>
+                              <li><a href="../source/Documentos/Comunicado3.pdf" target="_blank"> Cominicado
+                                  organizacional 3 / 08-04-2023</a></li>
+                              <li><a href="../source/Documentos/Comunicado4.pdf" target="_blank"> Cominicado
+                                  organizacional 4 / 12-04-2023</a></li>
+                              <li><a href="../source/Documentos/Comunicado5.pdf" target="_blank"> Cominicado
+                                  organizacional 5 / 16-04-2023</a></li>
+                            </ul>
+                            </p>
+                          </figcaption>
+                        </figure>
+                      </div>
+                    </div>
+                    <!--Pie de MOdal-->
+                    <div id="footer-Modal" class="modal-footer">
+                      <button type="button" class="btn-danger" data-dismiss="modal">cerrar</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!--Cierre Modal --Comunicados -->
+
+              <div class="feature col">
+                <div
+                  class="feature-icon d-inline-flex align-items-center justify-content-center text-bg-primary bg-gradient fs-2 mb-3">
+                  <svg class="bi" width="1em" height="1em">
+                    <use xlink:href="#toggles2" />
+                  </svg>
+                </div>
+                <h3 class="fs-2">Información importante</h3>
+                <p id="p">Puede consultar la informacion sobre calendario de pagos de planilla, lista de feriados
+                  segun el país o calendario de implementaciones y/o realeses.</p>
+                <a href="#" class="icon-link" data-toggle="modal" data-target="#mymodal3">
+                  Ir a Detalle
+                  <svg class="bi">
+                    <use xlink:href="#chevron-right" />
+                  </svg>
+                </a>
+              </div>
+              <!--Ventana Modal -- Informacion -->
+              <div class="modal" id="mymodal3">
+                <div class="modal-dialog">
+                  <div class="modal-content">
+                    <!--Cabecera Modal-->
+                    <div class="modal-header justify-content-center" id="headerModal">
+                      <img src="../source/imagenes/Logo.png" alt="Logo" id="imgenModal">
+                      <h4 class="modal-title"> Informacion</h4>
+                      <button type="button" class="close" data-dismiss="modal">
+                        &times;</button>
+                    </div>
+                    <!--Cuerpo de ventana Modal-->
+                    <div class="modal-body">
+                      <div class="container justify-content-center">
+                        <figure>
+                          <div class="contenedor-imagenes">
+
+                            <div class="contacto" id="div_planilla">
+                              <h4 class="nombre-contacto">Planilla</h4>
+                              <img src="../source/imagenes/PagoPlanilla.png" alt="Planillas" onclick="mostrarPlanilla()"
+                                width="100" height="100" class="rounded-circle">
+                              <div class="cla_pago" id="id_pago">
+                                <img src="../source/imagenes/CalendarioPagoPlanilla.png" alt="Calendario">
+                              </div>
+                            </div>
+
+                            <div class="contacto" id="div_feriados">
+                              <h4 class="nombre-contacto">Feriados</h4>
+                              <img src="../source/imagenes/Feriados.png" alt="Proveedor" onclick="mostrarFeriados()"
+                                width="100" height="100" class="rounded-circle">
+                              <div class="cla_Feriado" id="id_Feriado">
+                                <div class="list-group">
+                                  <a href="#" class="list-group-item list-group-item-action list-group-item-primary">01
+                                    de Enero
+                                    de 2023</a>
+                                  <a href="#"
+                                    class="list-group-item list-group-item-action list-group-item-secondary">06 de
+                                    Abril de 2023</a>
+                                  <a href="#" class="list-group-item list-group-item-action list-group-item-success">07
+                                    de Abril
+                                    de 2023</a>
+                                  <a href="#" class="list-group-item list-group-item-action list-group-item-danger">11
+                                    de Abril de 2023</a>
+                                  <a href="#" class="list-group-item list-group-item-action list-group-item-warning">02
+                                    de Julio
+                                    de 2023 /a>
+                                    <a href="#" class="list-group-item list-group-item-action list-group-item-info">02
+                                      de Agosto de 2023</a>
+                                    <a href="#" class="list-group-item list-group-item-action list-group-item-light">14
+                                      de
+                                      Agosto de 2023</a>
+                                    <a href="#" class="list-group-item list-group-item-action list-group-item-dark">03
+                                      de Septiembre de 2023</a>
+                                    <a href="#"
+                                      class="list-group-item list-group-item-action list-group-item-primary">15 de
+                                      Septiembre de 2023</a>
+                                    <a href="#"
+                                      class="list-group-item list-group-item-action list-group-item-secondary">01 de
+                                      Diciembre de 2023</a>
+                                    <a href="#"
+                                      class="list-group-item list-group-item-action list-group-item-success">25 de
+                                      Dicimbre de 2023</a>
+                                </div>
+                              </div>
+                            </div>
+
+                            <div class="contacto" id="div_Releases">
+                              <h4 class="nombre-contacto">Publicación</h4>
+                              <img src="../source/imagenes/Releases.png" alt="Cliente" onclick="mostrarReleases()"
+                                width="100" height="100" class="rounded-circle">
+                              <div class="cla_Releases" id="id_Releases">
+
+                                <div
+                                  class="d-flex flex-column flex-md-row p-4 gap-4 py-md-5 align-items-center justify-content-center">
+                                  <div class="list-group list-group-checkable d-grid gap-2 border-0">
+                                    <input class="list-group-item-check pe-none" type="radio"
+                                      name="listGroupCheckableRadios" id="listGroupCheckableRadios1" value="" checked>
+                                    <label class="list-group-item rounded-3 py-3" for="listGroupCheckableRadios1">
+                                      Marzo 2023
+                                      <span class="d-block small opacity-50">Primera actualizacion del año</span>
+                                    </label>
+
+                                    <input class="list-group-item-check pe-none" type="radio"
+                                      name="listGroupCheckableRadios" id="listGroupCheckableRadios2" value="">
+                                    <label class="list-group-item rounded-3 py-3" for="listGroupCheckableRadios2">
+                                      Junio 2023
+                                      <span class="d-block small opacity-50">Segunda actualizacion del año</span>
+                                    </label>
+
+                                    <input class="list-group-item-check pe-none" type="radio"
+                                      name="listGroupCheckableRadios" id="listGroupCheckableRadios3" value="">
+                                    <label class="list-group-item rounded-3 py-3" for="listGroupCheckableRadios3">
+                                      Septiembre 2023
+                                      <span class="d-block small opacity-50">Tercera actualizacion del año</span>
+                                    </label>
+
+                                    <input class="list-group-item-check pe-none" type="radio"
+                                      name="listGroupCheckableRadios" id="listGroupCheckableRadios3" value="">
+                                    <label class="list-group-item rounded-3 py-3" for="listGroupCheckableRadios3">
+                                      Diciembre 2023
+                                      <span class="d-block small opacity-50">Cuarta actualizacion del año</span>
+                                    </label>
+                                  </div>
+                                </div>
+
+                              </div>
+                            </div>
+                          </div>
+
+                      </div>
+                      </figure>
+                    </div>
+                  </div>
+                  <!--Pie de MOdal-->
+                  <div id="footer-Modal" class="modal-footer">
+                    <button type="button" class="btn-danger" data-dismiss="modal">cerrar</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!--Cierre Modal --Valores -->
+
+
+
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <div class="row bg-light">
+      <div id="id_divFooter" class="container col-md-12">
+        <footer>
+          <!-- Footer -->
+          <footer class="text-center text-lg-start bg-light text-muted">
+            <!-- Section: Social media -->
+            <section class="d-flex justify-content-center justify-content-lg-between p-4 border-bottom">
+              <!-- Left -->
+              <div class="me-5 d-none d-lg-block">
+                <span>Puedes contactarnos a través de: </span>
+              </div>
+              <!-- Left -->
+              <!-- Right -->
+              <!--https://www.bing.com/images/search?view=detailV2&thid=OSK.HERO63zKoSQdje1DN-RalyqXlAgxBa2shJpd-Yg-z38KGPw&mediaurl=https%3a%2f%2fmedia.gettyimages.com%2fphotos%2fcollection-of-round-popular-social-media-black-logos-picture-id660687774&exph=998&expw=1024&q=logotipo&FORM=IRPRST&selectedIndex=0&cbid=OSK.HERO63zKoSQdje1DN-RalyqXlAgxBa2shJpd-Yg-z38KGPw&cbn=KnowledgeCard&ajaxhist=0&ajaxserp=0-->
+              <div>
+                <a href="" class="me-4 text-reset">
+                  <i class="fab fa-facebook-f"> <img src="../source/imagenes/facebook.png" width="30" height="30"
+                      alt="facebook"></i>
+                </a>
+                <a href="" class="me-4 text-reset">
+                  <i class="fab fa-twitter"><img src="../source/imagenes/twitter.png" width="30" height="30"
+                      alt="twitter"></i>
+                </a>
+                <a href="" class="me-4 text-reset">
+                  <i class="fab fa-google"><img src="../source/imagenes/google.png" width="30" height="30"
+                      alt="google"></i>
+                </a>
+                <a href="" class="me-4 text-reset">
+                  <i class="fab fa-instagram"><img src="../source/imagenes/instagram.png" width="30" height="30"
+                      alt="instagram"></i>
+                </a>
+                <a href="" class="me-4 text-reset">
+                  <i class="fab fa-linkedin"><img src="../source/imagenes/linkedin.png" width="30" height="30"
+                      alt="linkedin"></i>
+                </a>
+                <a href="" class="me-4 text-reset">
+                  <i class="fab fa-github"><img src="../source/imagenes/github.png" width="30" height="30"
+                      alt="github"></i>
+                </a>
+              </div>
+
+              <!-- Right -->
+            </section>
+            <!-- Section: Social media -->
+
+            <!-- Section: Links  -->
+            <section class="">
+              <div class="container text-center text-md-start mt-5">
+                <!-- Grid row -->
+                <div class="row mt-3">
+                  <!-- Grid column -->
+                  <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+                    <!-- Content -->
+                    <h6 id="h6" class=" h6 text-uppercase fw-bold mb-4">
+                      <i class=" fas fa-gem me-3"></i>Soft 4 You
+                    </h6>
+                    <p>
+                      <img src="../source/imagenes/Logo2.png" alt="Logo" width="80" height="70">
+                    </p>
+                  </div>
+                  <!-- Grid column -->
+
+                  <!-- Grid column -->
+                  <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+                    <!-- Links -->
+                    <h6 id="h6" class="text-uppercase fw-bold mb-4">
+                      Productos
+                    </h6>
+                    <p>
+                      <a href="#!" class="text-reset">Asesoria</a>
+                    </p>
+                    <p>
+                      <a href="#!" class="text-reset">Desarrollo de sistemas</a>
+                    </p>
+                  </div>
+                  <!-- Grid column -->
+
+                  <!-- Grid column -->
+                  <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
+                    <!-- Links -->
+                    <h6 id="h6" class="text-uppercase fw-bold mb-4">
+                      Referencias
+                    </h6>
+                    <p>
+                      <a href="#!" class="text-reset">2222-1111</Link></a>
+                    </p>
+                    <p>
+                      <a href="#!" class="text-reset">2222-3333</a>
+                    </p>
+                  </div>
+                  <!-- Grid column -->
+
+                  <!-- Grid column -->
+                  <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+                    <!-- Links -->
+                    <h6 id="h6" class="text-uppercase fw-bold mb-4">Contacto</h6>
+                    <p><i class="fas fa-home me-3"></i> Cartago Costa Rica</p>
+                    <p>
+                      <i class="fas fa-envelope me-3"></i>
+                      soft4you@gmail.com
+                    </p>
+                    <p><i class="fas fa-phone me-3"></i> UAM CR</p>
+                  </div>
+                  <!-- Grid column -->
+                </div>
+                <!-- Grid row -->
+              </div>
+            </section>
+            <!-- Section: Links  -->
+
+            <!-- Copyright -->
+            <div class="text-center p-4" style="background-color: rgba(0, 0, 0, 0.05);">
+              © 2023 Copyright:
+              <a class="text-reset fw-bold" href="#">Proyecto Programación Avanzada</a>
+              <!--
+                        <a class="text-reset fw-bold" href="https://mdbootstrap.com/">MDBootstrap.com</a>
+                        -->
+            </div>
+            <!-- Copyright -->
+          </footer>
+          <!-- Footer -->
+        </footer>
+      </div>
+    </div>
+  </div>
+
+
+  <script src="../js/bootstrap.bundle.min.js"></script>
+  <!--<script src="../js/bootstrap2.bundle.min.js"></script>-->
+
+</body>
+
+</html>

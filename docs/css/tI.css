@@ -1,0 +1,412 @@
+
+:root {
+  --black:#000000ef;
+  --primary: #0f249b;
+  --white: #fcfafa;
+  --blue: #3f6ec5;
+  --red:#ba0606;
+  --orange:#cc6109;
+  --orangeb:#e0905a;
+  --grey:#d9dbdd;
+
+}
+
+body
+{
+    color: #181818; 
+    overflow: hidden;
+    font-family: 'Muli', sans-serif;
+    font-weight: 300;
+    color: var(--primary); 
+    overflow-y: scroll;
+    
+}
+
+
+#main_wrapper
+{
+    display:midle;
+ 
+
+}
+
+#id_container
+{
+    
+    height: 70px;
+
+    
+}
+
+#divrow
+{
+    background-color: #3e3d3d;
+    display: flex;
+}
+
+header
+{
+    display: inline-block;
+    height: 70px;  
+    width: 2000px;
+    background-color: var(--grey);
+}
+
+
+body {
+    background-color:var(--white);
+  }
+
+  #titulo
+  {
+    color: #3f6ec5;
+    text-decoration: none;
+    font-size: 2.5em;
+    font-style: rgb(107, 168, 238) bold;
+  }
+ 
+#Recursos
+{
+    
+    font-size: 1em;
+    color: blue;
+    left: 190px;
+    top: -30px;
+}
+
+
+#rhumanos
+{
+  position: relative;
+  display: inline-block;
+    color: white;
+
+}
+#rhuimage
+{
+position: relative;
+left: 740px;
+top: -250px
+}
+
+
+#imagen_logo, #titulo
+{
+  display: inline-block;
+}
+
+#id_container
+{
+  display: inline-block;
+}
+
+  .organigrama{
+    position: relative;
+    display: block;
+  
+  }
+  
+  .organigrama * {
+    margin: 0px;
+    padding: 0px;
+  }
+  
+  .organigrama ul {
+      padding-top: 20px;
+    position: relative;
+  }
+  
+  .organigrama li {
+      float: left;
+    text-align: center;
+      list-style-type: none;
+      padding: 20px 5px 0px 5px;
+    position: relative;
+  }
+  
+  .organigrama li::before, .organigrama li::after {
+      content: '';
+      position: absolute;
+    top: 0px;
+    right: 50%;
+      border-top: 1px solid rgba(63, 27, 195, 0.7);
+      width: 50%;
+    height: 20px;
+  }
+  
+  .organigrama li::after{
+      right: auto;
+    left: 50%;
+      border-left: 1px solid rgba(63, 27, 195, 0.7);
+  }
+  
+  .organigrama li:only-child::before, .organigrama li:only-child::after {
+      display: none;
+  }
+  
+  .organigrama li:only-child {
+    padding-top: 0;
+  }
+  
+  .organigrama li:first-child::before, .organigrama li:last-child::after{
+      border: 0 none;
+  }
+  
+  .organigrama li:last-child::before{
+      border-right: 1px solid rgba(63, 27, 195, 0.7);
+      -webkit-border-radius: 0 5px 0 0;
+      -moz-border-radius: 0 5px 0 0;
+      border-radius: 0 5px 0 0;
+  }
+  
+  .organigrama li:first-child::after{
+      border-radius: 5px 0 0 0;
+      -webkit-border-radius: 5px 0 0 0;
+      -moz-border-radius: 5px 0 0 0;
+  }
+  
+  .organigrama ul ul::before {
+      content: '';
+      position: absolute;
+    top: 0;
+    left: 50%;
+      border-left: 1px solid rgba(63, 27, 195, 0.7);
+      width: 0;
+    height: 20px;
+  }
+  
+  .organigrama li a {
+      border: 1px solid rgba(63, 27, 195, 0.7);
+      padding: 1em 0.75em;
+      text-decoration: none;
+      color: #333;
+    background-color: rgba(255,255,255,0.5);
+      font-family: arial, verdana, tahoma;
+      font-size: 0.85em;
+      display: inline-block;
+      border-radius: 5px;
+      -webkit-border-radius: 5px;
+      -moz-border-radius: 5px;
+    -webkit-transition: all 500ms;
+    -moz-transition: all 500ms;
+    transition: all 500ms;
+  }
+  
+  .organigrama li a:hover {
+      border: 1px solid #fff;
+      color: #ddd;
+    background-color: rgba(63, 27, 195, 0.7);
+      display: inline-block;
+  }
+  
+  .organigrama > ul > li > a {
+    font-size: 1em;
+    font-weight: bold;
+  }
+  
+  .organigrama > ul > li > ul > li > a {
+    width: 8em;
+  }
+
+  .footer-distributed{
+	background: #666;
+	box-shadow: 0 1px 1px 0 rgba(0, 0, 0, 0.12);
+	box-sizing: border-box;
+	width: 100%;
+	text-align: left;
+	font: bold 16px sans-serif;
+	padding: 55px 50px;
+    
+}
+.footer-distributed{
+    position: relative;
+    top: 370px;
+}
+
+.footer-distributed .footer-left,
+.footer-distributed .footer-center,
+.footer-distributed .footer-right{
+	display: inline-block;
+	vertical-align: top;
+}
+.footer-distributed h3{
+    position: relative;
+    left:40px;
+}
+/* Footer left */
+
+.footer-distributed .footer-left {
+    position: relative;
+	width: 40%;
+    left: 30px;
+}
+
+/* The company logo */
+
+.footer-distributed h3{
+	color:  #ffffff;
+	font: normal 36px 'Open Sans', cursive;
+	margin: 0;
+}
+
+.footer-distributed h3 span{
+	color:  rgb(54, 54, 184);
+}
+
+/* Footer links */
+
+.footer-distributed .footer-links{
+	color:  #ffffff;
+	margin: 20px 0 12px;
+	padding: 0;
+}
+
+.footer-distributed .footer-links a{
+	display:inline-block;
+	line-height: 1.8;
+  font-weight:400;
+	text-decoration: none;
+	color:  inherit;
+}
+
+.footer-distributed .footer-company-name{
+	color:  #222;
+	font-size: 14px;
+	font-weight: normal;
+	margin: 0;
+}
+
+/* Footer Center */
+
+.footer-distributed .footer-center{
+	position: relative;
+    width: 35%;
+    right: 350px;
+}
+
+
+.footer-distributed .footer-center i{
+	background-color:  #33383b;
+	color: #ffffff;
+	font-size: 25px;
+	width: 38px;
+	height: 38px;
+	border-radius: 50%;
+	text-align: center;
+	line-height: 42px;
+	margin: 10px 15px;
+	vertical-align: middle;
+}
+
+.footer-distributed .footer-center i.fa-envelope{
+	font-size: 17px;
+	line-height: 38px;
+}
+
+.footer-distributed .footer-center p{
+	display: inline-block;
+	color: #ffffff;
+  font-weight:400;
+	vertical-align: middle;
+	margin:0;
+}
+
+.footer-distributed .footer-center p span{
+	display:block;
+	font-weight: normal;
+	font-size:14px;
+	line-height:2;
+}
+
+.footer-distributed .footer-center p a{
+	color: rgb(54, 54, 184);
+	text-decoration: none;;
+}
+
+.footer-distributed .footer-links a:before {
+  content: "|";
+  font-weight:300;
+  font-size: 20px;
+  left: 0;
+  color: #fff;
+  display: inline-block;
+  padding-right: 5px;
+}
+
+.footer-distributed .footer-links .link-1:before {
+  content: none;
+}
+
+/* Footer Right */
+
+.footer-distributed .footer-right{
+    position: relative;
+	width: 20%;
+    left: 40px;
+}
+
+.footer-distributed .footer-company-about{
+	line-height: 20px;
+	color:  #92999f;
+	font-size: 13px;
+	font-weight: normal;
+	margin: 0;
+}
+
+.footer-distributed .footer-company-about span{
+	display: block;
+	color:  #ffffff;
+	font-size: 14px;
+	font-weight: bold;
+	margin-bottom: 20px;
+}
+
+.footer-distributed .footer-icons{
+	margin-top: 25px;
+}
+
+.footer-distributed .footer-icons a{
+	display: inline-block;
+	width: 35px;
+	height: 35px;
+	cursor: pointer;
+	background-color:  #33383b;
+	border-radius: 2px;
+
+	font-size: 20px;
+	color: #ffffff;
+	text-align: center;
+	line-height: 35px;
+
+	margin-right: 3px;
+	margin-bottom: 5px;
+}
+
+/* If you don't want the footer to be responsive, remove these media queries */
+
+@media (max-width: 880px) {
+
+	.footer-distributed{
+		font: bold 14px sans-serif;
+	}
+
+	.footer-distributed .footer-left,
+	.footer-distributed .footer-center,
+	.footer-distributed .footer-right{
+		display: block;
+		width: 100%;
+		margin-bottom: 40px;
+		text-align: center;
+	}
+
+	.footer-distributed .footer-center i{
+		margin-left: 0;
+	}
+    #company{
+        position: relative;
+        color: #222;
+       
+    }
+    
+}
+

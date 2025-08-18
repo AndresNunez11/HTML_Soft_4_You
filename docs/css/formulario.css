@@ -1,0 +1,81 @@
+
+
+
+#solicitud 
+{
+  width: 50%;
+  margin: auto;
+  margin-top: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 2px solid #40a2e8;
+}
+  
+h2 
+{
+  text-align: center;
+}
+  
+#div_form
+{
+  margin: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+label 
+{
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input[type="text"],  input[type="email"],  input[type="date"],  textarea 
+{
+  padding: 5px;
+  width: 250px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button[type="submit"],button[type="button"]
+{
+
+  padding: 10px 20px;
+  background-color: #0077cc;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.botones 
+{
+  display: inline-block;
+  text-align: center;
+  height: 35.5px;
+  margin-bottom: 25px;
+}
+
+button[type="button"]
+{
+  width: 150px;
+}
+#div_prin
+{
+  display: block;
+  display: contents;
+  align-items: center;
+  justify-content: center;
+  border-color: blue;
+  margin-bottom: 20px ;
+}
+#id_contenido
+{
+  display: inline-block;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 50px;
+}

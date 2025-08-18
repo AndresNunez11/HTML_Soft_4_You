@@ -1,0 +1,78 @@
+/* Centrar todo el contenido */
+
+
+/* Colocar el subtítulo encima de las imágenes */
+.titulo 
+{
+  margin-bottom: 20px;
+}
+
+/* Crear espacio proporcional entre las imágenes */
+.contenedor-imagenes 
+{
+  margin-left: 200px;
+  margin-right: 200px;
+  margin-top: 100px;
+  margin-bottom: 100px;
+  align-self: start;
+  display:inline-flexbox;
+  text-align: center;
+  gap: 50px; /* Espacio proporcional entre las imágenes */
+}
+
+.nombre-contacto
+{
+  margin-bottom: 30px;
+}
+
+/* Centrar el texto y aplicar estilos a los contactos */
+.contacto 
+{
+  flex-direction: column;
+  width: 250px;
+  margin: 10px 10px;
+}
+
+
+
+.contacto img 
+{
+  width: 201px;
+  height: 192px;
+  object-fit: cover;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+
+.cla_emple,.cla_prove, .cla_cli
+{
+  display: none;
+}
+
+#ul_contacto
+{
+  list-style: none;
+  border: 2px solid #40a2e8;
+  text-align: justify;
+  content: center;
+
+}
+
+#li_contacto
+{
+  text-align: justify;
+}
+
+#regresar 
+{
+  position: fixed;
+  top:150px;
+  left: 200px;
+  padding: 10px 20px;
+  background-color: #0077cc;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}

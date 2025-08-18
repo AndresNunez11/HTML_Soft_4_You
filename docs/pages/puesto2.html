@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auxiliar contable</title>
+
+    <link href="../css/puesto2.css" rel ="stylesheet"/>
+</head>
+<body>
+    <header>
+            <h1>Auxiliar Contable</h1>
+     
+    </header>
+
+    <div class="container" id="=content">
+       
+            <div class="item">
+                
+            <div class="item-text">
+                <h1>Requisitos</h1>
+                <p>-Título de contabilidad</p>
+                <p>-1-2 años de experiencia</p>
+                <p>-Dominio de Excel</p>
+                <p>-Actualizado en aspectos legales y laborales</p>
+                <p>-Conocimienti en elaboracion de planillas</p>
+                <p>-Trabajar bajo presion y por resultados</p>
+            
+            </div>
+            </div>
+
+            <div class="item">
+                
+                <div class="item-text">
+                    <h1>Ofrecemos</h1>
+                    <p>-Salario de acuerdo a experiencia</p>
+                    <p>-Ambiente agradable de trabajo</p>
+                    <p>-Trabajo Hibrido</p>
+                    <p>-Horario laboral de lunes a viernes</p>
+                
+                </div>
+                </div>
+
+    </div>
+    <article>
+        <a href="javascript:mailpage()">Enviar correo para aplicar a este puesto</a>
+    </article>
+
+    <script lang="javascript">
+        function mailpage()
+        {
+            mail_str = "mailto:info@trendystore.com?"+
+            document.title;
+
+            mail_str +=". Enlace: "+ location.href;
+            location.href = mail_str;
+        }
+
+    </script>
+
+</body>
+</html>

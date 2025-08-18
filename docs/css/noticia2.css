@@ -1,0 +1,81 @@
+@font-face
+{
+    font-family: 'BallparkWeiner';
+    src: url('fonts/ballpark.eot');
+    src: url('fonts/ballpark.eot?#iefix') format('embedded-opentype'),
+         url('fonts/ballpark.woff') format('woff'),
+         url('fonts/ballpark.ttf') format('truetype'),
+         url('fonts/ballpark.svg#BallparkWeiner') format('svg');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face
+{
+    font-family: 'Dayrom';
+    src: url('fonts/dayrom.eot');
+    src: url('fonts/dayrom.eot?#iefix') format('embedded-opentype'),
+         url('fonts/dayrom.woff') format('woff'),
+         url('fonts/dayrom.ttf') format('truetype'),
+         url('fonts/dayrom.svg#Dayrom') format('svg');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/*Elementos principales de la pagina */
+
+
+body
+{
+    font-family: 'Trebuchet MS', Arial, Helvetica, sans-serif;
+    font-size: 1.2em;
+    color: #181818;
+    width: 1100px;
+        margin: auto;
+}
+
+
+
+header h1
+{
+    font-family: 'Dayrom', serif;
+    font-size: 2.6em;
+    margin-top: 35px;
+    font-weight: normal;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+header h2
+{
+    color: gray;
+    font-size: 1em;
+}
+
+header h3
+{
+    font-size: 1.2em;
+    margin-top: 60px;
+}
+
+
+article p
+{
+    line-height: 150%;
+    display: inline-block;
+    vertical-align: top;
+    margin-top: 90px;
+    width: 1100px;
+    margin-right: 10px;
+}
+
+.imagen
+{
+    margin-top: 90px;
+    width: 700px;
+    margin-right: 25px;
+    border-radius: 15px;
+    margin-left: 200px;
+}
+
